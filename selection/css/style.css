@@ -1,0 +1,42 @@
+.container {
+    padding: 2rem;
+    text-align: center;
+}
+
+.game-list {
+    list-style: none;
+    margin-top: 2rem;
+    display: inline-block;
+    text-align: left;
+}
+
+.game-list li {
+    margin-bottom: 1rem;
+}
+
+.game-list a {
+    display: block;
+    padding: 1rem;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    text-decoration: none;
+    color: #333;
+    transition: background-color 0.3s, transform 0.3s;
+}
+
+.game-list a:hover {
+    background-color: #f0f0f0;
+    transform: translateY(-3px);
+}
+
+.game-title {
+    font-weight: bold;
+    font-size: 1.2rem;
+}
+
+.game-author {
+    display: block;
+    font-size: 0.9rem;
+    color: #666;
+    margin-top: 0.25rem;
+}
