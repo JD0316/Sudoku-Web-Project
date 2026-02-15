@@ -6,7 +6,7 @@ This project is a mock website for the popular puzzle game, Sudoku. It was creat
 
 ## Project Information
 
-*   **Live Website URL:** [Link to your live website on GitHub Pages]
+*   **Live Website URL:** https://jd0316.github.io/Sudoku-Web-Project/
 *   **GitHub Repo:** https://github.com/JD0316/Sudoku-Web-Project.git
 *   **Video Walkthrough:** https://youtu.be/Iikt-GwyYCs
 *   **Collaborators:** N/A
